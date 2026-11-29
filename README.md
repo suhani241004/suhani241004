@@ -1,7 +1,12 @@
-# Hey there! I'm Suhani Saxena 👋
+<div align="center">
+  <img src="pic.jpeg" width="180" alt="Suhani Saxena" />
+</div>
 
-### `Data Science Student` · `Data Analytics` · `Machine Learning` · `Software Development`
+<h1 align="center">Hey there! I'm Suhani Saxena 👋</h1>
 
+<h3 align="center">
+  Data Science Student · Data Analytics · Machine Learning · Software Development
+</h3>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+meaningful+insights;Building+data-driven+solutions;Exploring+Machine+Learning+%26+AI;Learning%2C+building%2C+and+growing+every+day!" alt="Typing SVG" />
 </p>
@@ -119,6 +124,14 @@ An experiment evaluating the impact of a free-delivery threshold on customer con
 <p align="center">
   <a href="https://github.com/suhani241004">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/suhani-saxena-a07abb28a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/saxena.suhani24/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
